@@ -1,5 +1,5 @@
 first_name = "Ahmad"
-last_name = "Al-Janaideh"
+last_name = "Al Ganaideh"
 
 whole_name = first_name + " " + last_name
 
